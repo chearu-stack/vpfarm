@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Фото готового блюда пока не добавлено</title>
+  <desc id="desc">Нейтральная иллюстрация тарелки на тёплом тёмном фоне</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#292321"/>
+      <stop offset="1" stop-color="#17181a"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#37302b"/>
+      <stop offset=".82" stop-color="#242426"/>
+      <stop offset="1" stop-color="#d2a47f" stop-opacity=".65"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="600" cy="390" r="245" fill="url(#plate)" stroke="#d2a47f" stroke-opacity=".4" stroke-width="3"/>
+  <circle cx="600" cy="390" r="190" fill="none" stroke="#d2a47f" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M510 390c25-50 65-50 90 0s65 50 90 0" fill="none" stroke="#9ba17a" stroke-opacity=".85" stroke-width="8" stroke-linecap="round"/>
+  <path d="M550 325c-25-25 10-42 0-70m50 70c-25-25 10-42 0-70m50 70c-25-25 10-42 0-70" fill="none" stroke="#d2a47f" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
+  <text x="600" y="735" fill="#f2e9dc" fill-opacity=".9" font-family="Georgia,serif" font-size="38" text-anchor="middle">Фото готового блюда</text>
+  <text x="600" y="785" fill="#c8c4be" fill-opacity=".72" font-family="Arial,sans-serif" font-size="22" text-anchor="middle">будет добавлено</text>
+</svg>
