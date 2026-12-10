@@ -617,6 +617,111 @@
       "dateModified": "2026-12-10"
     },
     {
+      "id": "shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade",
+      "group": "duck",
+      "groupLabel": "Индоутка",
+      "title": "Шашлык из индоутки с луком-пореем в соевом маринаде",
+      "kind": "Горячее блюдо",
+      "description": "Сочные куски индоутки, замаринованные в соевом соусе с чесноком и мёдом, в компании нежного лука-порея — ароматный шашлык для мангала или духовки.",
+      "time": "2 ч 30 мин",
+      "prepTime": "20 мин",
+      "servings": "4 порции",
+      "image": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/cover.webp",
+      "alt": "Готовое блюдо: Шашлык из индоутки с луком-пореем в соевом маринаде",
+      "ingredients": [
+        "Филе индоутки — 800 г",
+        "Лук-порей — 2 стебля",
+        "Соевый соус — 100 мл",
+        "Мёд — 1 ст. л.",
+        "Чеснок — 3 зубчика",
+        "Растительное масло — 2 ст. л.",
+        "Молотый чёрный перец — по вкусу",
+        "Соль — по вкусу"
+      ],
+      "steps": [
+        {
+          "text": "Филе индоутки нарежьте кусками примерно 4–5 см, удаляя лишний жир.",
+          "photos": [
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-01-01.webp",
+              "alt": "Фото шага 1",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-01-02.webp",
+              "alt": "Фото шага 1",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Для маринада смешайте соевый соус, мёд, измельчённый чеснок, растительное масло и чёрный перец.",
+          "photos": []
+        },
+        {
+          "text": "Залейте мясо маринадом, перемешайте и оставьте в прохладном месте на 1,5–2 часа.",
+          "photos": [
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-03-01.webp",
+              "alt": "Фото шага 3",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Лук-порей промойте и нарежьте крупными кольцами толщиной 2–3 см.",
+          "photos": [
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-04-01.webp",
+              "alt": "Фото шага 4",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Нанизывайте на шампуры куски индоутки, чередуя их с кольцами лука-порея.",
+          "photos": [
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-05-01.webp",
+              "alt": "Фото шага 5",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Готовьте на разогретых углях 15–20 минут, периодически переворачивая и сбрызгивая оставшимся маринадом, до готовности мяса.",
+          "photos": [
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-06-01.webp",
+              "alt": "Фото шага 6",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-06-02.webp",
+              "alt": "Фото шага 6",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-06-03.webp",
+              "alt": "Фото шага 6",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Дайте шашлыку отдохнуть 5 минут и подавайте горячим.",
+          "photos": [
+            {
+              "src": "img/recipes/shashlyk-iz-indoutki-s-lukom-poreem-v-soevom-marinade/step-07-01.webp",
+              "alt": "Фото шага 7",
+              "caption": ""
+            }
+          ]
+        }
+      ],
+      "dateModified": "2026-12-10"
+    },
+    {
       "id": "goose-buckwheat",
       "group": "goose",
       "groupLabel": "Гусь",
