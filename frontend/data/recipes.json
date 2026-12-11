@@ -341,10 +341,16 @@
         },
         {
           "text": "Подавайте сэндвичи, украсив свежей петрушкой и посыпав перцем горошком для аромата.",
-          "photos": []
+          "photos": [
+            {
+              "src": "img/recipes/sendvich-s-kotletoy-iz-indeyki-i-marinovannym-lukom/step-10-01.webp",
+              "alt": "Фото шага 10",
+              "caption": ""
+            }
+          ]
         }
       ],
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-11"
     },
     {
       "id": "shashlyk-iz-indeyki-s-zhirovoy-prosloykoy-grudki",
