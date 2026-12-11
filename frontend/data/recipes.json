@@ -597,6 +597,109 @@
       "dateModified": "2026-12-11"
     },
     {
+      "id": "broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami",
+      "group": "chicken",
+      "groupLabel": "Курица",
+      "title": "Бройлер на соли с картофельным пюре и солёными овощами",
+      "kind": "Горячее блюдо",
+      "description": "Целая тушка бройлера, разрезанная напополам, запечённая на подушке из крупной соли, подаётся с нежным картофельным пюре и солёными овощами.",
+      "time": "1 ч 30 мин",
+      "prepTime": "20 мин",
+      "servings": "4 порции",
+      "image": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/cover.webp",
+      "alt": "Готовое блюдо: Бройлер на соли с картофельным пюре и солёными овощами",
+      "ingredients": [
+        "Бройлер (тушка) — 1 шт. (от 1,5 кг)",
+        "Соль крупная каменная — 1 кг",
+        "Картофель — 1 кг",
+        "Молоко — 150 мл",
+        "Масло сливочное — 50 г",
+        "Соль — по вкусу",
+        "Перец чёрный молотый — по вкусу",
+        "Солёные огурцы — 2 шт.",
+        "Квашеная капуста — 100 г",
+        "Солёные помидоры — 1 шт. (по желанию)"
+      ],
+      "steps": [
+        {
+          "text": "Бройлера вымойте, разделите на две половины и обсушите бумажным полотенцем. Натрите полутушки снаружи и внутри солью и перцем.",
+          "photos": [
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-01-01.webp",
+              "alt": "Фото шага 1",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-01-02.webp",
+              "alt": "Фото шага 1",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "В форму для запекания насыпьте крупную соль слоем около 1,5–2 см.",
+          "photos": [
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-02-01.webp",
+              "alt": "Фото шага 2",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Положите половинки бройлера разрезом вниз на соляную подушку.",
+          "photos": [
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-03-01.webp",
+              "alt": "Фото шага 3",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-03-02.webp",
+              "alt": "Фото шага 3",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-03-03.webp",
+              "alt": "Фото шага 3",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Разогрейте духовку до 200 °C. Запекайте бройлера 50–60 минут, пока кожица не станет золотистой, а сок, выделяющийся при проколе бедра, не будет прозрачным.",
+          "photos": [
+            {
+              "src": "img/recipes/broyler-na-soli-s-kartofelnym-pyure-i-solyonymi-ovoschami/step-04-01.webp",
+              "alt": "Фото шага 4",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "text": "Пока запекается птица, очистите картофель, нарежьте крупными кусками и отварите в подсоленной воде до мягкости (20–25 минут).",
+          "photos": []
+        },
+        {
+          "text": "Слейте воду, добавьте горячее молоко и сливочное масло, разомните в пюре до однородности. Попробуйте на соль, при необходимости добавьте.",
+          "photos": []
+        },
+        {
+          "text": "Солёные огурцы нарежьте кружочками, капусту отожмите от рассола. Если используете солёные помидоры, нарежьте дольками (зависит от плотности).",
+          "photos": []
+        },
+        {
+          "text": "Готового бройлера выньте из духовки, дайте отдохнуть 5–10 минут, затем аккуратно снимите с соляной корки и переложите на блюдо.",
+          "photos": []
+        },
+        {
+          "text": "Подавайте бройлера с картофельным пюре и солёными овощами.",
+          "photos": []
+        }
+      ],
+      "dateModified": "2026-12-11"
+    },
+    {
       "id": "duck-apples",
       "group": "duck",
       "groupLabel": "Индоутка",
