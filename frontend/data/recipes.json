@@ -756,8 +756,8 @@
       "time": "1 ч 30 мин",
       "prepTime": "20 мин",
       "servings": "4 порции",
-      "image": null,
-      "alt": "Фото готового блюда «Жареные язычки индоутки» пока не добавлено",
+      "image": "img/recipes/zharenye-yazychki-indoutki/cover.webp",
+      "alt": "Готовое блюдо: Жареные язычки индоутки",
       "ingredients": [
         "Язычки индоутки — 700 г",
         "Вода — 2 л",
@@ -805,7 +805,7 @@
           "photos": []
         }
       ],
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-11"
     },
     {
       "id": "indoutka-tushyonnaya-s-gribami-i-pomidorami-so-spagetti",
