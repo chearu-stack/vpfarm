@@ -443,7 +443,7 @@
       "time": "1 ч 15 мин",
       "prepTime": "",
       "servings": "",
-      "image": null,
+      "image": "img/recipes/chicken-herbs/cover.webp",
       "alt": "Готовое блюдо: Курица с чесноком и лимоном",
       "ingredients": [
         "Курица — 1–1,5 кг",
@@ -455,46 +455,22 @@
       "steps": [
         {
           "text": "Смешайте масло, сок половины лимона, измельчённый чеснок, соль и специи.",
-          "photos": [
-            {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
-            }
-          ]
+          "photos": []
         },
         {
           "text": "Натрите курицу маринадом и оставьте на 20–30 минут.",
-          "photos": [
-            {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
-            }
-          ]
+          "photos": []
         },
         {
           "text": "Положите в форму вместе с дольками лимона.",
-          "photos": [
-            {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
-            }
-          ]
+          "photos": []
         },
         {
           "text": "Запекайте при 190 °C. Пищевым термометром проверьте температуру в самой толстой части: она должна быть не ниже 75 °C.",
-          "photos": [
-            {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
-            }
-          ]
+          "photos": []
         }
       ],
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-11"
     },
     {
       "id": "vyalenoe-karpachcho-iz-grudki-broylera",
