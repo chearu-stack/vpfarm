@@ -975,7 +975,7 @@
       "time": "20 мин",
       "prepTime": "",
       "servings": "",
-      "image": null,
+      "image": "img/recipes/egg-omelet/cover.webp",
       "alt": "Готовое блюдо: Пышный омлет с зеленью",
       "ingredients": [
         "Яйца — 4 шт.",
@@ -1026,7 +1026,7 @@
           ]
         }
       ],
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-11"
     },
     {
       "id": "offal-stew",
