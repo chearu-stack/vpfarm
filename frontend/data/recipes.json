@@ -780,7 +780,7 @@
       "prepTime": "",
       "servings": "",
       "image": null,
-      "alt": "Готовое блюдо: Индоутка с яблоками",
+      "alt": "Фото готового блюда «Индоутка с яблоками» пока не добавлено",
       "ingredients": [
         "Индоутка — 1 шт.",
         "Яблоки — 3 шт.",
@@ -793,9 +793,9 @@
           "text": "Промокните птицу бумажным полотенцем и натрите солью и перцем.",
           "photos": [
             {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
+              "src": "img/recipes/duck-apples/step-01-01.webp",
+              "alt": "Фото шага 1",
+              "caption": ""
             }
           ]
         },
@@ -803,23 +803,39 @@
           "text": "Яблоки и лук нарежьте крупно.",
           "photos": [
             {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Заглушка фото: подготовка яблок и лука",
-              "caption": "Заглушка · фото ингредиентов"
+              "src": "img/recipes/duck-apples/step-02-01.webp",
+              "alt": "Фото шага 2",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/duck-apples/step-02-02.webp",
+              "alt": "Фото шага 2",
+              "caption": ""
             }
           ]
         },
         {
           "text": "Часть яблок и лука положите внутрь птицы, остальное распределите в форме.",
-          "photos": []
+          "photos": [
+            {
+              "src": "img/recipes/duck-apples/step-03-01.webp",
+              "alt": "Фото шага 3",
+              "caption": ""
+            }
+          ]
         },
         {
           "text": "Накройте форму фольгой и запекайте при 180 °C.",
           "photos": [
             {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
+              "src": "img/recipes/duck-apples/step-04-01.webp",
+              "alt": "Фото шага 4",
+              "caption": ""
+            },
+            {
+              "src": "img/recipes/duck-apples/step-04-02.webp",
+              "alt": "Фото шага 4",
+              "caption": ""
             }
           ]
         },
@@ -827,18 +843,24 @@
           "text": "Снимите фольгу для румяной корочки. Пищевым термометром проверьте температуру в самой толстой части: не ниже 75 °C.",
           "photos": [
             {
-              "src": "img/recipe-step-placeholder.svg",
-              "alt": "Место для фотографии этого шага",
-              "caption": "Заглушка · фото шага"
+              "src": "img/recipes/duck-apples/step-05-01.webp",
+              "alt": "Фото шага 5",
+              "caption": ""
             }
           ]
         },
         {
           "text": "Дайте блюду немного постоять перед подачей.",
-          "photos": []
+          "photos": [
+            {
+              "src": "img/recipes/duck-apples/step-06-01.webp",
+              "alt": "Фото шага 6",
+              "caption": ""
+            }
+          ]
         }
       ],
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-14"
     },
     {
       "id": "zharenye-yazychki-indoutki",
