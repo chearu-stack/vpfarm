@@ -19,7 +19,13 @@
     const noteText = document.getElementById('product-details-note');
     const detailsSection = document.getElementById('product-details-facts-section');
     const detailsText = document.getElementById('product-details-facts');
+    const detailsContent = detailsDialog.querySelector('.product-details-content');
     const detailsDragRegion = document.getElementById('product-details-drag-region');
+    const recipeLinkLabels = {
+        turkey: 'Рецепты из индейки', chicken: 'Рецепты из курицы', duck: 'Рецепты из индоутки',
+        goose: 'Рецепты из гуся', eggs: 'Рецепты с яйцами', offal: 'Рецепты из субпродуктов',
+        preserves: 'Рецепты с тушёнкой',
+    };
     const statusDetails = {
         in_stock: { label: 'В наличии', button: 'Связаться по поводу товара' },
         out_of_stock: { label: 'Нет в наличии', button: 'Уточнить наличие' },
@@ -89,6 +95,16 @@
         detailsText.textContent = details;
         detailsSection.hidden = !details;
 
+        detailsContent.querySelector('.product-details-recipes-link')?.remove();
+        const recipeGroup = getRecipeGroup(product);
+        if (recipeGroup && recipeLinkLabels[recipeGroup]) {
+            const recipesLink = document.createElement('a');
+            recipesLink.className = 'product-recipes-link product-details-recipes-link';
+            recipesLink.href = `recipes/?product=${encodeURIComponent(recipeGroup)}#recipe-list`;
+            recipesLink.textContent = `${recipeLinkLabels[recipeGroup]} →`;
+            detailsContent.append(recipesLink);
+        }
+
         detailsImage.alt = product.name || 'Фото товара';
         detailsImage.dataset.placeholder = 'false';
         detailsImage.onerror = () => {
@@ -107,6 +123,18 @@
 
         detailsDialog.showModal();
         document.body.classList.add('has-open-product-details');
+    }
+
+    function getRecipeGroup(product) {
+        const text = `${product.id || ''} ${product.name || ''} ${product.category || ''}`.toLowerCase();
+        if (/яйц|\begg/.test(text)) return 'eggs';
+        if (/субпродукт|печен|желуд|серд|лап|\boffal\b/.test(text)) return 'offal';
+        if (/туш[её]н|консерв|\bstew\b/.test(text)) return 'preserves';
+        if (/индей|\bturkey\b/.test(text)) return 'turkey';
+        if (/индоут|утк|\bduck\b/.test(text)) return 'duck';
+        if (/гус|\bgeese?\b/.test(text)) return 'goose';
+        if (/кур|бройлер|корнишон|\bchicken\b|\bbroiler\b/.test(text)) return 'chicken';
+        return '';
     }
 
     function renderProduct(product) {

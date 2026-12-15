@@ -206,6 +206,9 @@ body.has-open-product-details { overflow: hidden; }
 .product-details-section[hidden] { display: none; }
 .product-details-section h3 { margin: 0 0 10px; color: #d2a47f; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .product-details-section p { margin: 0; color: #d0d0d3; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.product-recipes-link { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; margin-top: 8px; color: #d2a47f !important; font-size: .84rem; font-weight: 650; text-align: center; text-decoration: underline; text-decoration-color: rgba(210,164,127,.42); text-underline-offset: 4px; }
+.product-recipes-link:hover { color: #f0c9a5 !important; text-decoration-color: currentColor; }
+.product-recipes-link:focus-visible { outline: 2px solid #d2a47f; outline-offset: 3px; }
 .product-details-note { padding: 18px 20px; border-left: 2px solid #d2a47f; background: rgba(210,164,127,.07); }
 .product-details-close-form { position: absolute; z-index: 2; top: 10px; right: 10px; margin: 0; }
 .product-details-close { display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; background: rgba(18,19,22,.82); color: white; font-size: 1.8rem; line-height: 1; cursor: pointer; }
